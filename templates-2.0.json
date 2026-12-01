@@ -4,8 +4,8 @@
     {
       "type": 3,
       "title": "OPC UA to MQTT Stack",
-      "description": "This stack deploys an OPC UA PLC simulation, OPC Router, Mosquitto MQTT broker, and a mqtt management.",
-      "note": "This stack sets up an OPC UA PLC simulation, OPC Router for data handling, Mosquitto MQTT broker for messaging, and a management from cedalo.<br/><br/><hr/><strong>After deployment</strong>, you can access the OPC Router and cedalo management via the exposed ports.<br/ ><h4><a href='http://localhost:40080'>Open the stack dashboard http://localhost:40080 after successfull deployment</a></h4>",
+      "description": "This stack deploys an OPC UA PLC simulation, connubes OPC Router, Mosquitto MQTT broker, and a mqtt management.",
+      "note": "This stack sets up an OPC UA PLC simulation, connubes OPC Router for data handling, Mosquitto MQTT broker for messaging, and a management from cedalo.<br/><br/><hr/><strong>After deployment</strong>, you can access the connubes OPC Router and cedalo management via the exposed ports.<br/ ><h4><a href='http://localhost:40080'>Open the stack dashboard http://localhost:40080 after successfull deployment</a></h4>",
       "categories": [
         "edge",
         "messaging",
@@ -22,13 +22,13 @@
         {
           "name": "INITIAL_USERNAME",
           "label": "Initial Admin User",
-          "description": "The initial username for the OPC Router and cedalo admin user.",
+          "description": "The initial username for the connubes OPC Router and cedalo admin user.",
           "default": "admin"
         },
         {
           "name": "INITIAL_PASSWORD",
           "label": "Initial Admin Password",
-          "description": "The initial password for the OPC Router and cedalo admin user. The password must be at least 12 characters long.",
+          "description": "The initial password for the connubes OPC Router and cedalo admin user. The password must be at least 12 characters long.",
           "default": "OPCRouterStack"
         },
         {
@@ -43,8 +43,8 @@
     {
       "type": 3,
       "title": "OPC UA to InfluxDB Stack",
-      "description": "This stack deploys an OPC UA PLC simulation, OPC Router, and InfluxDB.",
-      "note": "This stack sets up an OPC UA PLC simulation, OPC Router for data handling, and InfluxDB for data storage.<br/><br/><hr/><strong>After deployment</strong>, you can access the OPC Router and InfluxDB via the exposed ports.<br/ ><h4><a href='http://localhost:40180'>Open the stack dashboard http://localhost:40180 after successfull deployment</a></h4>",
+      "description": "This stack deploys an OPC UA PLC simulation, connubes OPC Router, and InfluxDB.",
+      "note": "This stack sets up an OPC UA PLC simulation, connubes OPC Router for data handling, and InfluxDB for data storage.<br/><br/><hr/><strong>After deployment</strong>, you can access the connubes OPC Router and InfluxDB via the exposed ports.<br/ ><h4><a href='http://localhost:40180'>Open the stack dashboard http://localhost:40180 after successfull deployment</a></h4>",
       "categories": [
         "edge",
         "database",
@@ -61,13 +61,13 @@
         {
           "name": "INITIAL_USERNAME",
           "label": "Initial Admin User",
-          "description": "The initial username for the OPC Router and influxDB admin user.",
+          "description": "The initial username for the connubes OPC Router and influxDB admin user.",
           "default": "admin"
         },
         {
           "name": "INITIAL_PASSWORD",
           "label": "Initial Admin Password",
-          "description": "The initial password for the OPC Router and influxDB admin user. The password must be at least 12 characters long.",
+          "description": "The initial password for the connubes OPC Router and influxDB admin user. The password must be at least 12 characters long.",
           "default": "OPCRouterStack"
         },
         {
@@ -82,8 +82,8 @@
     {
       "type": 3,
       "title": "OPC UA to REST Stack",
-      "description": "This stack deploys an OPC UA PLC simulation, OPC Router, and a Webhook Tester.",
-      "note": "This stack sets up an OPC UA PLC simulation, OPC Router for data handling, and a Webhook Tester for REST endpoint simulation.<br/><br/><hr/><strong>After deployment</strong>, you can access the OPC Router and Webhook Tester via the exposed ports.<br/ ><h4><a href='http://localhost:40280'>Open the stack dashboard http://localhost:40280 after successfull deployment</a></h4>",
+      "description": "This stack deploys an OPC UA PLC simulation, connubes OPC Router, and a Webhook Tester.",
+      "note": "This stack sets up an OPC UA PLC simulation, connubes OPC Router for data handling, and a Webhook Tester for REST endpoint simulation.<br/><br/><hr/><strong>After deployment</strong>, you can access the connubes OPC Router and Webhook Tester via the exposed ports.<br/ ><h4><a href='http://localhost:40280'>Open the stack dashboard http://localhost:40280 after successfull deployment</a></h4>",
       "categories": [
         "edge",
         "web",
@@ -100,13 +100,13 @@
         {
           "name": "INITIAL_USERNAME",
           "label": "Initial Admin User",
-          "description": "The initial username for the OPC Router admin user.",
+          "description": "The initial username for the connubes OPC Router admin user.",
           "default": "admin"
         },
         {
           "name": "INITIAL_PASSWORD",
           "label": "Initial Admin Password",
-          "description": "The initial password for the OPC Router admin user. The password must be at least 12 characters long.",
+          "description": "The initial password for the connubes OPC Router admin user. The password must be at least 12 characters long.",
           "default": "OPCRouterStack"
         },
         {
@@ -121,8 +121,8 @@
     {
       "type": 3,
       "title": "MQTT to Email Stack",
-      "description": "This stack deploys an OPC Router, Mosquitto MQTT broker, and smtp4dev.",
-      "note": "This stack sets up an OPC Router for data handling, Mosquitto MQTT broker for messaging, and smtp4dev for email testing.<br/><br/><hr/><strong>After deployment</strong>, you can access the OPC Router and smtp4dev via the exposed ports.<br/ ><h4><a href='http://localhost:40380'>Open the stack dashboard http://localhost:40380 after successfull deployment</a></h4>",
+      "description": "This stack deploys a connubes OPC Router, Mosquitto MQTT broker, and smtp4dev.",
+      "note": "This stack sets up a connubes OPC Router for data handling, Mosquitto MQTT broker for messaging, and smtp4dev for email testing.<br/><br/><hr/><strong>After deployment</strong>, you can access the connubes OPC Router and smtp4dev via the exposed ports.<br/ ><h4><a href='http://localhost:40380'>Open the stack dashboard http://localhost:40380 after successfull deployment</a></h4>",
       "categories": [
         "messaging",
         "email",
@@ -139,13 +139,13 @@
         {
           "name": "INITIAL_USERNAME",
           "label": "Initial Admin User",
-          "description": "The initial username for the OPC Router admin user.",
+          "description": "The initial username for the connubes OPC Router admin user.",
           "default": "admin"
         },
         {
           "name": "INITIAL_PASSWORD",
           "label": "Initial Admin Password",
-          "description": "The initial password for the OPC Router admin user. The password must be at least 12 characters long.",
+          "description": "The initial password for the connubes OPC Router admin user. The password must be at least 12 characters long.",
           "default": "OPCRouterStack"
         },
         {
@@ -160,8 +160,8 @@
     {
       "type": 3,
       "title": "OPC UA to MSSQL & Grafana Umati Dashboard",
-      "description": "This stack deploys an OPC Router, MSSQL database, and Grafana for visualizing Umati OPC UA data.",
-      "note": "This stack sets up an OPC Router for data handling, MSSQL database for storing data, and Grafana for visualizing the data.<br/><br/><hr/><strong>After deployment</strong>, you can access the OPC Router and Grafana via the exposed ports.<br/ ><h4><a href='http://localhost:40680'>Open the stack dashboard http://localhost:40680 after successfull deployment</a></h4>",
+      "description": "This stack deploys a connubes OPC Router, MSSQL database, and Grafana for visualizing Umati OPC UA data.",
+      "note": "This stack sets up a connubes OPC Router for data handling, MSSQL database for storing data, and Grafana for visualizing the data.<br/><br/><hr/><strong>After deployment</strong>, you can access the connubes OPC Router and Grafana via the exposed ports.<br/ ><h4><a href='http://localhost:40680'>Open the stack dashboard http://localhost:40680 after successfull deployment</a></h4>",
       "categories": [
         "database",
         "visualization",
@@ -178,13 +178,13 @@
         {
           "name": "INITIAL_USERNAME",
           "label": "Initial Admin User",
-          "description": "The initial username for the OPC Router and Grafana admin user.",
+          "description": "The initial username for the connubes OPC Router and Grafana admin user.",
           "default": "admin"
         },
         {
           "name": "INITIAL_PASSWORD",
           "label": "Initial Admin Password",
-          "description": "The initial password for the OPC Router  and Grafana admin user. The password must be at least 12 characters long.",
+          "description": "The initial password for the connubes OPC Router  and Grafana admin user. The password must be at least 12 characters long.",
           "default": "OPCRouterStack"
         },
         {
